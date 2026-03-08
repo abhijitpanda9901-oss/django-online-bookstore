@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Bookstore</title>
+</head>
+<body>
+
+<h1>Online Bookstore</h1>
+
+{% for book in books %}
+
+    <h2>{{ book.title }}</h2>
+    <p>Author: {{ book.author }}</p>
+    <p>Price: ₹{{ book.price }}</p>
+    <p>{{ book.description }}</p>
+
+    <hr>
+
+{% endfor %}
+
+</body>
+</html>
